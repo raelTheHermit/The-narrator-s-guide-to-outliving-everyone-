@@ -1,4 +1,4 @@
-### Chapter 2
+### Chapter 2: Insufficient Authority
 
 I should know what that thing is.
 
