@@ -1,21 +1,20 @@
 # SESSION LOG AND BEATS
 
 ## Session log (current)
-LAST CHAPTER APPROVED: Chapter 3, "Watching Properly."
-CURRENT DRAFT: Chapter 4, "Too Loud, Too Late," saved in Chapters/Chapter_04_Too_Loud_Too_Late.md. Awaiting author review; its new scene details are draft-only and are not canon until approved.
-SUMMARY: Brienjar wakes bodiless over a mountain pass, learns his three concepts, and realizes he narrates. He reaches the Authority limit when trying to identify the beast, then learns to retain small observed details. Kiraen's right leg gives out and the beast turns toward her. In the Chapter 4 draft, Brienjar's attempts to narrate desired outcomes fail; Kiraen survives because the beast loses its footing on loosened stone. Raloren's warnings reach her from above, and Brienjar realizes Raloren is watching rather than fighting.
-APPROVED FACTS: Raloren's voice and name are established. Authority is an inexplicable certainty, not a message. The beast has dark, stone-like plated hide, and a shoulder that can be slightly pierced. It reacts when Kiraen approaches from its left and guards a faint seam on its left flank. Kiraen's right leg is increasingly unreliable, and her shoulder is injured. Brienjar retains small directly observed details better than broad information.
-DRAFT-ONLY DETAILS PENDING APPROVAL: The beast's earlier strike loosens a slab of stone; its own weight shifts the slab and makes it stumble, allowing Kiraen to escape. Raloren is positioned above and apart from the fight and calls warnings that Kiraen can hear.
+LAST CHAPTER APPROVED: Chapter 4, "Too Loud, Too Late."
+CURRENT DRAFT: No chapter currently awaiting author review. Chapter 4 is approved and its scene details are canon.
+SUMMARY: Brienjar wakes bodiless over a mountain pass, learns his three concepts, and realizes he narrates. He reaches the Authority limit when trying to identify the beast, then learns to retain small observed details. Kiraen's right leg gives out and the beast turns toward her. Brienjar's attempts to narrate desired outcomes fail; Kiraen survives because the beast loses its footing on loosened stone. Raloren's warnings reach her from above, and Brienjar realizes Raloren is watching rather than fighting.
+APPROVED FACTS: Raloren's voice and name are established. Authority is an inexplicable certainty, not a message. The beast has dark, stone-like plated hide, and a shoulder that can be slightly pierced. It reacts when Kiraen approaches from its left and guards a faint seam on its left flank. Kiraen's right leg is increasingly unreliable, and her shoulder is injured. Brienjar retains small directly observed details better than broad information. The beast's earlier strike loosens a slab of stone; its own weight shifts the slab and makes it stumble, allowing Kiraen to escape. Raloren is positioned above and apart from the fight and calls warnings that Kiraen can hear.
 THINGS PLANTED: the beast's left side and faint seam; Kiraen's right leg; Raloren's familiar voice; the 【 】 narration lines; Brienjar's inability to make desired events happen by narrating them.
 AUTHORITY AND COSTS SO FAR: No confirmed Authority gain. No confirmed cost.
 NEXT BEAT: Chapter 5, "The Other Watcher."
-OPEN QUESTIONS: Raloren's proposed habit of counting aloud is explicitly marked PROPOSED in the beat and needs author approval before it is treated as canon. The odd Voice and the companion remain unresolved.
-APPROVED CHAPTERS: Chapters 1–3 are stored in Chapters/. Chapter 4 is a draft pending author review.
+OPEN QUESTIONS: Raloren's proposed habit of counting aloud is explicitly marked PROPOSED in the beat and needs author approval before it is treated as canon. The odd Voice and the companion remain unresolved. Further editor information is expected after the editor's changes tomorrow; check it before drafting the next chapter.
+APPROVED CHAPTERS: Chapters 1–4 are stored in Chapters/.
 ## Beat format
 Who wants what, what gets in the way, what changes by the end.
 
 ## Arc 1 beats (Ch 1-8)
-
+ 
 ### Ch 1 (written)
 He wakes with no body, learns his three concepts, realizes he narrates, and senses other Voices announcing skills.
 
